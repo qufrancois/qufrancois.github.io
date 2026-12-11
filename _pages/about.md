@@ -7,7 +7,7 @@ subtitle: Institut de mathématiques de Toulouse, 1R1 - 214
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: profpic3.jpg
   image_circular: false # crops the image to make it circular
   address: 
 
@@ -18,7 +18,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 ---
 
-Since September 2026, I am maître de conférences at 
+Since September 2026, I an associate professor (maître de conférences) at 
 [Institut de mathématiques de Toulouse](https://www.math.univ-toulouse.fr/fr/). 
 
 From 2025 to 2026, I was a postdoctoral researcher under the supervision of [Raphaël Butez](https://sites.google.com/site/rabutez/) and [Rémi Bardenet](https://rbardenet.github.io) at [Laboratoire Paul Painlevé](https://math.univ-lille.fr) and [CRIStAL](https://www.cristal.univ-lille.fr). 
